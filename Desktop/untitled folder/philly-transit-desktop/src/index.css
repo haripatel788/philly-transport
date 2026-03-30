@@ -1,0 +1,105 @@
+:root {
+  --text: #3b3f46;
+  --text-h: #0b1220;
+  --muted: rgba(11, 18, 32, 0.62);
+  --bg: #f6f7fb;
+  --surface: #ffffff;
+  --border: #e5e7eb;
+  --shadow: 0 14px 40px rgba(15, 23, 42, 0.12);
+  --septa: #0f3d5c;
+  --septa2: #1f6aa5;
+  --uber: #000000;
+  --lyft: #ff00bf;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 16px/150% var(--sans);
+  letter-spacing: 0.1px;
+  color-scheme: light dark;
+  color: var(--text);
+  background:
+    radial-gradient(1200px 600px at 20% 0%, rgba(31, 106, 165, 0.18), transparent 50%),
+    radial-gradient(900px 500px at 90% 10%, rgba(255, 0, 191, 0.08), transparent 55%),
+    var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 15px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #cbd5e1;
+    --text-h: #f8fafc;
+    --muted: rgba(226, 232, 240, 0.62);
+    --bg: #0b1220;
+    --surface: rgba(255, 255, 255, 0.06);
+    --border: rgba(255, 255, 255, 0.12);
+    --shadow: 0 18px 50px rgba(0, 0, 0, 0.45);
+    --septa: #cfe9ff;
+    --septa2: #93c5fd;
+  }
+}
+
+#root {
+  width: min(1100px, calc(100% - 32px));
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: left;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  padding: 22px 0 28px;
+}
+
+body {
+  margin: 0;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 650;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 34px;
+  letter-spacing: -0.6px;
+  margin: 0 0 10px;
+  @media (max-width: 1024px) {
+    font-size: 28px;
+  }
+}
+h2 {
+  font-size: 16px;
+  line-height: 130%;
+  letter-spacing: -0.1px;
+  margin: 0 0 8px;
+}
+p {
+  margin: 0;
+}
+
+code {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+  font-size: 0.95em;
+  padding: 2px 6px;
+  background: rgba(15, 23, 42, 0.06);
+}
+
+@media (prefers-color-scheme: dark) {
+  code {
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
